@@ -1,0 +1,4 @@
+movement,count
+entry_left->exit_left,14
+entry_left->exit_right,5
+entry_right->exit_right,3
